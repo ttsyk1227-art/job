@@ -19,6 +19,11 @@
 ブラウザ用ツールを [`photo-cleaner/`](photo-cleaner/README.md) に同梱しています。
 `photo-cleaner/index.html` をブラウザで開くだけで使えます(サーバー不要・ファイルは外部に送信されません)。
 
+## ドライブ整理ツール
+
+NAS・増設ドライブの共有フォルダを、調べる→計画を確認→実行→元に戻せる、の順で安全に整理するブラウザ用ツールを
+[`file-organizer/`](file-organizer/README.md) に同梱しています(整理の手順書つき)。`file-organizer/index.html` を Chrome / Edge で開くだけで使えます。
+
 ## セットアップ
 
 ```bash
